@@ -111,15 +111,15 @@ node test/relcheck.js 300      # 关系专项：情愫/道侣密度、卡住的�
 
 | 开局 | 逐年 |
 | --- | --- |
-| ![开局](build/shots/shot-start3.png) | ![逐年](build/shots/shot-play3.png) |
+| ![开局](build/shots/shot-start3.webp) | ![逐年](build/shots/shot-play3.webp) |
 
 | 人物卡 | 人物图谱 |
 | --- | --- |
-| ![人物卡](build/shots/shot-npc.png) | ![人物图谱](build/shots/shot-gallery3.png) |
+| ![人物卡](build/shots/shot-npc.webp) | ![人物图谱](build/shots/shot-gallery3.webp) |
 
 | 结局 | 人物录（手机） |
 | --- | --- |
-| ![结局](build/shots/shot-end2.png) | ![人物录](build/shots/shot-roster.png) |
+| ![结局](build/shots/shot-end2.webp) | ![人物录](build/shots/shot-roster.webp) |
 
 ## 许可
 
