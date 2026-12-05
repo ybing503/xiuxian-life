@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>修真一世 · 修仙人生模拟</title>
+<link rel="preload" as="image" href="assets/ui/hero.webp" />
+<link rel="preload" as="image" href="assets/ui/paper.webp" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="region-bg" id="regionBg" aria-hidden="true">
+  <img id="regionBgImg" alt="" />
+  <i class="region-veil"></i>
+</div>
+<div class="app">
+
+  <header class="topbar">
+    <div class="brand">修真一世<em>XIANXIA · LIFE</em></div>
+    <div class="best" id="best"></div>
+  </header>
+
+  <!-- ============ 开局 ============ -->
+  <section id="screen-start" class="screen active">
+
+    <div class="hero">
+      <img class="hero-img" id="heroArt" src="assets/ui/hero.webp" alt="" />
+      <i class="hero-veil"></i>
+      <div class="hero-txt">
+        <span class="hero-eyebrow">五洲 · 二十三宗 · 一世浮沉</span>
+        <h1>修真一世</h1>
+        <span class="hero-sub">抽一根灵根，过一辈子的仙途</span>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2 class="sec-title"><i>序</i>身世</h2>
+      <div class="gender-row" id="genderRow"></div>
+    </div>
+
+    <div class="panel">
+      <h2 class="sec-title"><i>壹</i>灵根</h2>
+      <div class="root-wrap">
+        <div class="root-box" id="rootBox"></div>
+        <img class="root-icon" id="rootIcon" alt="" />
+      </div>
+      <button class="ghost small" id="rerollRoot">逆天改命（一次机会）</button>
+    </div>
+
+    <div class="panel">
+      <h2 class="sec-title"><i>贰</i>天赋<small>十枚命牌中择其三</small></h2>
+      <div class="talent-grid" id="talentGrid"></div>
+    </div>
+
+    <div class="panel">
+      <h2 class="sec-title"><i>叁</i>加点<small>余 <b id="ptsLeft">20</b> 点</small>
+        <button class="mini" id="randAttr" title="把剩下的点数随机撒开">随机分配</button>
+      </h2>
+      <div class="attr-list" id="attrList"></div>
+      <p class="tip">体魄管筋骨与寿元；悟性管修行与破境；仙姿管人心；家世管开局能借到的力。</p>
+    </div>
+
+    <div class="start-bar">
+      <button class="primary big" id="startBtn" disabled>开始这一世</button>
+    </div>
+  </section>
+
+  <!-- ============ 游戏 ============ -->
+  <section id="screen-play" class="screen">
+    <div class="hud">
+      <div class="hud-row">
+        <div class="hud-main">
+          <span class="age"><b id="hudAge">0</b><i>岁</i></span>
+          <img class="realm-badge" id="hudRealmBadge" alt="" />
+          <span class="realm" id="hudRealm">凡人</span>
+          <span class="gen" id="hudGender">—</span>
+        </div>
+        <div class="hud-life">
+          <span class="lab">寿元</span><span id="hudSpan">—</span>
+          <span class="lab">生命</span><span class="pips" id="hudPips"></span>
+        </div>
+      </div>
+      <div class="bars">
+        <div class="bar-wrap">
+          <span class="lab">修为</span>
+          <div class="bar"><div class="fill exp" id="barExp"></div></div>
+          <span class="num" id="hudExp">0</span>
+        </div>
+        <div class="bar-wrap">
+          <span class="lab">道心</span>
+          <div class="bar"><div class="fill spr" id="barSpr"></div></div>
+          <span class="num" id="hudSpr">50</span>
+        </div>
+        <div class="attrs" id="hudAttrs"></div>
+      </div>
+      <div class="hud-place">
+        <img class="fac-seal" id="hudSeal" alt="" />
+        <span class="place" id="hudPlace">—</span><span class="rel-list" id="hudRel"></span>
+      </div>
+    </div>
+
+    <div class="log" id="log"></div>
+
+    <div class="actions">
+      <button class="primary big" id="nextBtn">过一年 <kbd>空格</kbd></button>
+      <button class="ghost" id="autoBtn">自动</button>
+      <button class="ghost" id="chronBtn">江湖传闻</button>
+      <button class="ghost" id="galleryBtn">人物图谱</button>
+    </div>
+  </section>
+
+  <!-- ============ 结局 ============ -->
+  <section id="screen-end" class="screen">
+    <div class="ending" id="endingCard">
+      <div class="end-art" aria-hidden="true">
+        <img id="endArt" alt="" />
+        <i class="end-veil"></i>
+        <img class="end-realm" id="endRealmBadge" alt="" />
+      </div>
+      <div class="end-title" id="endTitle">—</div>
+      <div class="end-sub" id="endSub"></div>
+      <p class="end-body" id="endBody"></p>
+      <div class="end-stats" id="endStats"></div>
+    </div>
+    <div class="panel">
+      <h2 class="sec-title"><i>卷</i>一生回顾</h2>
+      <div class="log review" id="logReview"></div>
+    </div>
+    <div class="start-bar">
+      <button class="primary big" id="againBtn">再来一世</button>
+    </div>
+  </section>
+
+</div>
+
+<!-- 人物卡 -->
+<div class="modal" id="npcModal" hidden>
+  <div class="modal-card npc-card">
+    <button class="modal-x" id="npcClose">×</button>
+    <div class="npc-art">
+      <img class="npc-portrait" id="npcPortrait" alt="" />
+      <img class="npc-seal" id="npcSeal" alt="" />
+    </div>
+    <div class="npc-info">
+      <div class="npc-head">
+        <div class="npc-name" id="npcName">—</div>
+        <div class="npc-gender" id="npcGender">—</div>
+      </div>
+      <div class="npc-title" id="npcTitle">—</div>
+      <div class="npc-desc" id="npcDesc"></div>
+      <div class="npc-meta" id="npcMeta"></div>
+      <div class="npc-rel" id="npcRel"></div>
+    </div>
+  </div>
+</div>
+
+<!-- 江湖传闻 -->
+<div class="modal" id="chronModal" hidden>
+  <div class="modal-card wide">
+    <button class="modal-x" id="chronClose">×</button>
+    <div class="roster-head">江湖传闻<span class="roster-count" id="chronCount">0</span></div>
+    <div class="roster-list" id="chronList"></div>
+  </div>
+</div>
+
+<!-- 人物录 -->
+<div class="modal" id="rosterModal" hidden>
+  <div class="modal-card wide">
+    <button class="modal-x" id="rosterClose">×</button>
+    <div class="roster-head">这一世认得的人<span class="roster-count" id="rosterCount">0</span></div>
+    <div class="roster-list" id="rosterList"></div>
+  </div>
+</div>
+
+<!-- 人物图谱 -->
+<div class="modal" id="galleryModal" hidden>
+  <div class="modal-card wide gallery-card">
+    <button class="modal-x" id="galleryClose">×</button>
+    <div class="roster-head">人物图谱<span class="roster-count" id="galleryCount">0</span></div>
+    <div class="gallery-tabs" id="galleryTabs"></div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="world.js"></script>
+<script src="events.js"></script>
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

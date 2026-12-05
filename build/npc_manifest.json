@@ -1,0 +1,677 @@
+[
+ {
+  "id": "ji_qingwu",
+  "name": "姬清舞",
+  "gender": "f",
+  "faction": "dayong",
+  "region": "zhong",
+  "title": "大雍长公主",
+  "desc": "一身金线凤袍，说话比刀还利。她不修高，但背后站着一个王朝。"
+ },
+ {
+  "id": "ji_mingzhao",
+  "name": "姬明昭",
+  "gender": "m",
+  "faction": "dayong",
+  "region": "zhong",
+  "title": "大雍太子",
+  "desc": "大雍的太子，笑起来很温和，眼里没有笑。他记性好得让人不安。"
+ },
+ {
+  "id": "ji_yuntang",
+  "name": "姬云棠",
+  "gender": "f",
+  "faction": "dayong",
+  "region": "zhong",
+  "title": "大雍九公主",
+  "desc": "九公主不爱宫里的规矩，翻墙出宫比翻书还熟。她管长公主叫「阿姐」，管太子叫「那个谁」。"
+ },
+ {
+  "id": "xiao_wang",
+  "name": "萧望",
+  "gender": "m",
+  "faction": "dayong",
+  "region": "zhong",
+  "title": "殿前都尉",
+  "desc": "禁军统领，话很少，刀很快。他守的那道门，三百年没人硬闯成功。"
+ },
+ {
+  "id": "gu_changgeng",
+  "name": "顾长庚",
+  "gender": "m",
+  "faction": "taiqing",
+  "region": "zhong",
+  "title": "太清宗首徒",
+  "desc": "一身道袍洗得发白，剑挂在腰间像挂着件旧外套。他很少说话，说了都算数。"
+ },
+ {
+  "id": "shen_qingzhu",
+  "name": "沈青竹",
+  "gender": "f",
+  "faction": "taiqing",
+  "region": "zhong",
+  "title": "太清宗真传",
+  "desc": "清冷，话不多，剑比人还直。她跟顾长庚比过三十七次剑，输了三十七次。"
+ },
+ {
+  "id": "xuan_qingzi",
+  "name": "玄清子",
+  "gender": "m",
+  "faction": "taiqing",
+  "region": "zhong",
+  "title": "太清宗掌门",
+  "desc": "一把年纪，一双眼睛还是亮的。他说太清宗最难的不是修剑，是收徒。"
+ },
+ {
+  "id": "su_lianyue",
+  "name": "苏怜月",
+  "gender": "f",
+  "faction": "hehuan",
+  "region": "zhong",
+  "title": "合欢宗圣女",
+  "desc": "笑起来像春水漫过堤岸。她说双修不是要人，是要人身上的那点真火。"
+ },
+ {
+  "id": "hua_xiangrong",
+  "name": "花想容",
+  "gender": "f",
+  "faction": "hehuan",
+  "region": "zhong",
+  "title": "合欢宗宗主",
+  "desc": "合欢宗的宗主，看着不过三十岁。她说过一句很有名的话：我们不是不要脸，是不要命。"
+ },
+ {
+  "id": "liu_sanbian",
+  "name": "柳三变",
+  "gender": "m",
+  "faction": "hehuan",
+  "region": "zhong",
+  "title": "合欢宗长老",
+  "desc": "嘴上没个正经，修为却是实打实的。他教弟子第一课：先学会活着。"
+ },
+ {
+  "id": "bai_zhi",
+  "name": "白芷",
+  "gender": "f",
+  "faction": "baihe",
+  "region": "zhong",
+  "title": "百合宗大师姐",
+  "desc": "白衣，冷脸，一剑挑起半片落花。宗内弟子都怕她，也都偷偷看她。"
+ },
+ {
+  "id": "bai_wei",
+  "name": "白薇",
+  "gender": "f",
+  "faction": "baihe",
+  "region": "zhong",
+  "title": "百合宗弟子",
+  "desc": "大师姐的妹妹，性子软，剑却快。她总说姐姐太凶，自己却又学着姐姐的样子皱眉。"
+ },
+ {
+  "id": "yun_xiangyi",
+  "name": "云想衣",
+  "gender": "f",
+  "faction": "baihe",
+  "region": "zhong",
+  "title": "百合宗宗主",
+  "desc": "百合宗的宗主，一生未出山门。她说这世上最难的不是断情，是承认自己有情。"
+ },
+ {
+  "id": "qian_duoduo",
+  "name": "钱朵朵",
+  "gender": "f",
+  "faction": "wanbao",
+  "region": "zhong",
+  "title": "万宝阁少东家",
+  "desc": "算盘打得比剑快，笑起来眼睛弯成两枚铜钱。她算得清每一笔账，唯独算不清自己。"
+ },
+ {
+  "id": "qian_tong",
+  "name": "钱通",
+  "gender": "m",
+  "faction": "wanbao",
+  "region": "zhong",
+  "title": "万宝阁阁主",
+  "desc": "万宝阁的阁主，胖，和气，笑的时候眼睛看不见。他做生意从不用刀。"
+ },
+ {
+  "id": "xie_wujiu",
+  "name": "谢无咎",
+  "gender": "m",
+  "faction": "shuyuan",
+  "region": "zhong",
+  "title": "太虚书院山长",
+  "desc": "书院的山长，一支笔能写字也能杀人。他教弟子：先想明白，再动手。"
+ },
+ {
+  "id": "lu_wenzhao",
+  "name": "陆文昭",
+  "gender": "f",
+  "faction": "shuyuan",
+  "region": "zhong",
+  "title": "太虚书院讲书",
+  "desc": "书院最年轻的女先生，讲《问道》讲得满堂落泪。她说自己只是把话说清楚而已。"
+ },
+ {
+  "id": "sun_yaoer",
+  "name": "孙药儿",
+  "gender": "f",
+  "faction": "yaowang",
+  "region": "zhong",
+  "title": "药王谷少谷主",
+  "desc": "背着一只比自己还大的药篓，见谁都先看气色。她说医者最难治的是不想活的人。"
+ },
+ {
+  "id": "chu_yunlan",
+  "name": "楚云澜",
+  "gender": "m",
+  "faction": "wanjian",
+  "region": "dong",
+  "title": "万剑门剑子",
+  "desc": "站在礁石上一天不挪窝，只为了让一柄剑认得海风。剑眉星目，话很少。"
+ },
+ {
+  "id": "chu_jinghong",
+  "name": "楚惊鸿",
+  "gender": "m",
+  "faction": "wanjian",
+  "region": "dong",
+  "title": "万剑门剑主",
+  "desc": "楚云澜的兄长，万剑门实际的掌剑人。他教弟弟的第一句话是：剑不许比人快。"
+ },
+ {
+  "id": "hai_wuya",
+  "name": "海无涯",
+  "gender": "m",
+  "faction": "canglan",
+  "region": "dong",
+  "title": "沧澜海阁阁主",
+  "desc": "在海上漂了四十年，晒成一截老木头。他说海阁的账本比海图重要。"
+ },
+ {
+  "id": "a_li",
+  "name": "阿离",
+  "gender": "f",
+  "faction": null,
+  "region": "dong",
+  "title": "海畔散修",
+  "desc": "赤脚，裤脚卷到膝盖，捞海带的时候像在跟海打架。她说自己没名字，阿离是别人随口叫的。"
+ },
+ {
+  "id": "luo_qinghuan",
+  "name": "洛清欢",
+  "gender": "f",
+  "faction": "penglai",
+  "region": "dong",
+  "title": "蓬莱岛主之女",
+  "desc": "蓬莱岛的小姐，一辈子没下过岛。她的世界是三百步见方的园子，和园子外那片够不着的海。"
+ },
+ {
+  "id": "luo_changsheng",
+  "name": "洛长生",
+  "gender": "m",
+  "faction": "penglai",
+  "region": "dong",
+  "title": "蓬莱岛主",
+  "desc": "蓬莱岛主，三百年前上岛，再没走过。他说留下来不是因为不能走，是因为不想。"
+ },
+ {
+  "id": "qin_nu",
+  "name": "秦怒",
+  "gender": "m",
+  "faction": "nutao",
+  "region": "dong",
+  "title": "怒涛会会首",
+  "desc": "怒涛会的会首，一脸横肉，笑起来像要杀人。他分赃很匀，所以没人背叛他。"
+ },
+ {
+  "id": "xue_wuhen",
+  "name": "血无痕",
+  "gender": "m",
+  "faction": "xuemo",
+  "region": "nan",
+  "title": "血魔教少主",
+  "desc": "在血池里泡了十九年，皮肤白得像纸。他的笑不吓人，不笑才吓人。"
+ },
+ {
+  "id": "xue_luosha",
+  "name": "血罗刹",
+  "gender": "f",
+  "faction": "xuemo",
+  "region": "nan",
+  "title": "血魔教圣女",
+  "desc": "血魔教的圣女，杀人不眨眼，护弟弟也不眨眼。她说血池里出来的人，只信自家人。"
+ },
+ {
+  "id": "xue_laozu",
+  "name": "血老祖",
+  "gender": "m",
+  "faction": "xuemo",
+  "region": "nan",
+  "title": "血魔教教主",
+  "desc": "血魔教教主，活了很久，久到自己都记不清多少岁。他关心的事只剩一件：下一个是谁。"
+ },
+ {
+  "id": "gu_po",
+  "name": "蛊婆",
+  "gender": "f",
+  "faction": "wangu",
+  "region": "nan",
+  "title": "万蛊门长老",
+  "desc": "头发里养着三只蛊，说话的时候总有一只在她耳后动。她说：「虫比人老实。」"
+ },
+ {
+  "id": "a_man",
+  "name": "阿蛮",
+  "gender": "m",
+  "faction": "wangu",
+  "region": "nan",
+  "title": "万蛊门蛊童",
+  "desc": "蛊婆的孙子，不会说话，只会跟虫子说话。他养的蛊从不咬人，只咬欺负他的人。"
+ },
+ {
+  "id": "chi_xiao",
+  "name": "赤霄",
+  "gender": "m",
+  "faction": "fentian",
+  "region": "nan",
+  "title": "焚天谷谷主",
+  "desc": "焚天谷主，赤膊打铁打了六十年。他说剑和人一样，淬过火才知道哪边脆。"
+ },
+ {
+  "id": "you_mingzi",
+  "name": "幽冥子",
+  "gender": "m",
+  "faction": "yinluo",
+  "region": "nan",
+  "title": "阴罗殿殿主",
+  "desc": "阴罗殿主，脸白得不正常，说话声音像从很远的地方传来。殿里的灯，他一盏都没熄过。"
+ },
+ {
+  "id": "kong_chen",
+  "name": "空尘",
+  "gender": "m",
+  "faction": "xumi",
+  "region": "xi",
+  "title": "须弥寺行脚僧",
+  "desc": "背着一只破钵走遍西漠，鞋底磨穿了三次。他问人最多的一句话是：「你饿不饿？」"
+ },
+ {
+  "id": "kong_wen",
+  "name": "空闻",
+  "gender": "m",
+  "faction": "xumi",
+  "region": "xi",
+  "title": "须弥寺首座",
+  "desc": "须弥寺首座，讲经讲了四十年，声音很沉。他说师弟空尘比他有佛性，只是不肯留下来。"
+ },
+ {
+  "id": "bai_gu_zhen",
+  "name": "白骨真君",
+  "gender": "m",
+  "faction": "baigu",
+  "region": "xi",
+  "title": "白骨道之主",
+  "desc": "坐在一张用脊骨拼成的椅子上，指节敲着扶手。他说：「死人比活人讲道理。」"
+ },
+ {
+  "id": "lang_ya",
+  "name": "狼牙",
+  "gender": "m",
+  "faction": "tianlang",
+  "region": "xi",
+  "title": "天狼沙盗头目",
+  "desc": "天狼沙盗的头子，牙是尖的，笑起来像狼。他不抢空车，也不杀求饶的人。"
+ },
+ {
+  "id": "a_limu",
+  "name": "阿里木",
+  "gender": "m",
+  "faction": "shahai",
+  "region": "xi",
+  "title": "沙海商会大掌柜",
+  "desc": "跑了一辈子沙海的驼队掌柜，会七种话，五种方言里都带脏字。他说商队靠的是水，不是刀。"
+ },
+ {
+  "id": "ao_xue",
+  "name": "敖雪",
+  "gender": "f",
+  "faction": "tianyao",
+  "region": "bei",
+  "title": "天妖宫公主",
+  "desc": "一条白龙化的人形，生气的时候瞳孔会竖起来。她看人族的目光，像在看一种很旧的动物。"
+ },
+ {
+  "id": "ao_cang",
+  "name": "敖苍",
+  "gender": "m",
+  "faction": "tianyao",
+  "region": "bei",
+  "title": "天妖宫妖王",
+  "desc": "天妖宫的老龙王，睡一觉就是百年。他不在乎人族，只在乎女儿什么时候肯回宫。"
+ },
+ {
+  "id": "qing_ji",
+  "name": "青姬",
+  "gender": "f",
+  "faction": "tianyao",
+  "region": "bei",
+  "title": "天妖宫宫主亲卫",
+  "desc": "一条青蛇修成的女子，从不离敖雪左右。她说话很轻，像在耳边。"
+ },
+ {
+  "id": "shi_jian",
+  "name": "石涧",
+  "gender": "m",
+  "faction": "hanyuan",
+  "region": "bei",
+  "title": "寒渊守冢人",
+  "desc": "在冰下守了三百年剑冢，胡子上挂着霜。他说到第七十年就不冷了，只是也没再热过。"
+ },
+ {
+  "id": "bai_ya",
+  "name": "白牙",
+  "gender": "m",
+  "faction": "xueyuan",
+  "region": "bei",
+  "title": "雪原狼骑狼主",
+  "desc": "雪原狼骑的狼主，一头白发，身边总卧着一匹老狼。他说狼不认主人，只认一起活下来的。"
+ },
+ {
+  "id": "bing_li",
+  "name": "冰璃",
+  "gender": "f",
+  "faction": "xuanbing",
+  "region": "bei",
+  "title": "玄冰宫宫主",
+  "desc": "玄冰宫主，肤色像冰，声音像碎冰。她在宫里待了两百年，只出过一次门。"
+ },
+ {
+  "id": "su_wan",
+  "name": "苏婉",
+  "gender": "f",
+  "faction": "taiqing",
+  "region": "zhong",
+  "title": "太清宗戒律长老",
+  "desc": "太清宗管戒律的那位。她自己守规矩，却从不拿规矩去量别人，弟子们怕她，也更信她。"
+ },
+ {
+  "id": "li_wan",
+  "name": "李纨",
+  "gender": "f",
+  "faction": "shuyuan",
+  "region": "zhong",
+  "title": "书院女夫子",
+  "desc": "书院里教经义的女夫子，说话很慢，一句话能让人想三年。她说她这辈子只后悔过一件事，但从不说是什么。"
+ },
+ {
+  "id": "shen_youwei",
+  "name": "沈幼微",
+  "gender": "f",
+  "faction": "wanbao",
+  "region": "zhong",
+  "title": "万宝阁女掌柜",
+  "desc": "万宝阁分号的女掌柜，算盘打得比剑快。她说做生意和修行一样，急不得，也停不得。"
+ },
+ {
+  "id": "bai_lu",
+  "name": "白鹭",
+  "gender": "f",
+  "faction": "penglai",
+  "region": "dong",
+  "title": "蓬莱岛女修",
+  "desc": "从蓬莱来的女修，一身白，说话带着海风的调子。她说岛上的人都活得很久，久到忘了自己多少岁。"
+ },
+ {
+  "id": "jiang_wan",
+  "name": "姜晚",
+  "gender": "f",
+  "faction": "canglan",
+  "region": "dong",
+  "title": "沧澜海阁女掌事",
+  "desc": "海阁里管账的女掌事，一年有半年在船上。她说海上的账最难算，因为浪不算。"
+ },
+ {
+  "id": "zhu_sha",
+  "name": "朱砂",
+  "gender": "f",
+  "faction": "wangu",
+  "region": "nan",
+  "title": "万蛊门蛊女",
+  "desc": "万蛊门的蛊女，手腕上盘着一条红线似的小虫。她说那不是蛊，是她的妹妹。"
+ },
+ {
+  "id": "a_xiuluo",
+  "name": "阿修罗",
+  "gender": "f",
+  "faction": "yinluo",
+  "region": "nan",
+  "title": "阴罗殿殿主",
+  "desc": "阴罗殿的殿主，笑起来很好看，杀人的时候也笑。她说这世上没有什么是一定要守的，除了她自己愿意守的。"
+ },
+ {
+  "id": "sha_ji",
+  "name": "沙姬",
+  "gender": "f",
+  "faction": "shahai",
+  "region": "xi",
+  "title": "沙海盗魁",
+  "desc": "沙海里带队的女盗魁，一个人能压住三十个汉子。她说沙漠里没有规矩，只有水和命。"
+ },
+ {
+  "id": "yue_ya",
+  "name": "月牙",
+  "gender": "f",
+  "faction": "tianlang",
+  "region": "xi",
+  "title": "天狼部女祭司",
+  "desc": "天狼部的女祭司，脸上画着月牙。她替部族问天，问了很多年，天一次也没答过。"
+ },
+ {
+  "id": "xue_jian",
+  "name": "雪见",
+  "gender": "f",
+  "faction": "xueyuan",
+  "region": "bei",
+  "title": "雪原女猎手",
+  "desc": "雪原上的女猎手，一个人住在一间冰屋里。她说雪停的时候最冷，因为那时候什么都听得见。"
+ },
+ {
+  "id": "shuang_jian",
+  "name": "霜见",
+  "gender": "f",
+  "faction": "xuanbing",
+  "region": "bei",
+  "title": "玄冰宫二宫主",
+  "desc": "玄冰宫的二宫主，比她姐姐冰璃话多，也比她姐姐会看人。她说人心是暖的，只是冻久了就不肯承认。"
+ },
+ {
+  "id": "qiu_shui",
+  "name": "秋水",
+  "gender": "f",
+  "faction": "hehuan",
+  "region": "zhong",
+  "title": "合欢宗左使",
+  "desc": "合欢宗的左使，最会看人心里那点没说出口的东西。她说喜欢一个人不难，难的是让人也喜欢自己。"
+ },
+ {
+  "id": "gu_qingluo",
+  "name": "顾青萝",
+  "gender": "f",
+  "faction": "taiqing",
+  "region": "zhong",
+  "title": "太清宗女剑修",
+  "desc": "太清宗这一代最快的剑。她话很少，一天说不了十句，其中九句是「再来」。"
+ },
+ {
+  "id": "lu_zhaohua",
+  "name": "陆昭华",
+  "gender": "f",
+  "faction": "dayong",
+  "region": "zhong",
+  "title": "大雍女将军",
+  "desc": "大雍唯一的女将军，守北门十七年。她说守城门比守心容易，城门不会自己开。"
+ },
+ {
+  "id": "shen_fuyi",
+  "name": "沈拂衣",
+  "gender": "f",
+  "faction": "hehuan",
+  "region": "zhong",
+  "title": "合欢宗弟子",
+  "desc": "合欢宗的弟子，笑起来眼角有一点钩子。她说宗里的功法不是采补，是「让人愿意」。"
+ },
+ {
+  "id": "su_zhi",
+  "name": "苏芷",
+  "gender": "f",
+  "faction": "yaowang",
+  "region": "zhong",
+  "title": "药王谷女医",
+  "desc": "药王谷的女医，手很稳，心很软。她说自己救不了所有人，但每一个交到她手上的，她都要救到底。"
+ },
+ {
+  "id": "bai_tang",
+  "name": "白棠",
+  "gender": "f",
+  "faction": "baihe",
+  "region": "zhong",
+  "title": "百合宗小师妹",
+  "desc": "百合宗最年轻的一个，还不太会藏心事。师姐们都说她太软，她说软一点有什么不好。"
+ },
+ {
+  "id": "yun_niang",
+  "name": "云娘",
+  "gender": "f",
+  "faction": "wanbao",
+  "region": "zhong",
+  "title": "万宝阁拍卖师",
+  "desc": "万宝阁的拍卖师，一张嘴能让石头卖成玉。她说这世上没有卖不出的东西，只有说不清的好。"
+ },
+ {
+  "id": "liu_ruyan",
+  "name": "柳如烟",
+  "gender": "f",
+  "faction": "shuyuan",
+  "region": "zhong",
+  "title": "书院藏书阁主",
+  "desc": "书院藏书阁的主事，一辈子没出过中州。她说书里的路比外面长，她走不完。"
+ },
+ {
+  "id": "jiang_xue",
+  "name": "江雪",
+  "gender": "f",
+  "faction": "wanjian",
+  "region": "dong",
+  "title": "万剑门女剑修",
+  "desc": "万剑门的女剑修，剑名「一夜」。她说取这个名字是因为她只练了一夜，练了二十年。"
+ },
+ {
+  "id": "su_lu",
+  "name": "苏鹭",
+  "gender": "f",
+  "faction": "canglan",
+  "region": "dong",
+  "title": "沧澜海阁女修",
+  "desc": "海阁里跑船的，一年到头晒得黑。她说海上没有规矩，只有风向。"
+ },
+ {
+  "id": "cai_wei",
+  "name": "采薇",
+  "gender": "f",
+  "faction": "penglai",
+  "region": "dong",
+  "title": "蓬莱侍药女",
+  "desc": "蓬莱岛上侍药的姑娘，说话轻，走路也轻。她说岛上的人都很好，就是太寂寞了。"
+ },
+ {
+  "id": "hong_xiu",
+  "name": "红袖",
+  "gender": "f",
+  "faction": "nutao",
+  "region": "dong",
+  "title": "怒涛岛女海盗",
+  "desc": "怒涛岛的女海盗，刀口上舔血十年。她说海上的人不讲道理，只讲谁先动手。"
+ },
+ {
+  "id": "a_yue",
+  "name": "阿月",
+  "gender": "f",
+  "faction": "wangu",
+  "region": "nan",
+  "title": "万蛊门弟子",
+  "desc": "蛊婆带大的孩子，跟虫子一起长大。她说虫子比人诚实，饿了就咬，不装。"
+ },
+ {
+  "id": "ye_tan",
+  "name": "夜昙",
+  "gender": "f",
+  "faction": "yinluo",
+  "region": "nan",
+  "title": "阴罗殿灯使",
+  "desc": "阴罗殿点灯的人，一年只笑一次。她说灯灭的时候人不死，只是换了个地方亮。"
+ },
+ {
+  "id": "chi_hu",
+  "name": "赤狐",
+  "gender": "f",
+  "faction": "fentian",
+  "region": "nan",
+  "title": "焚天教圣女",
+  "desc": "焚天教的圣女，脾气跟教名一样。她说这世上只有两件事不能忍：被小看，和被可怜。"
+ },
+ {
+  "id": "gu_niang",
+  "name": "骨娘",
+  "gender": "f",
+  "faction": "xuemo",
+  "region": "nan",
+  "title": "血魔教骨使",
+  "desc": "血魔教里管骨的那一位。她身上挂着三十七枚指骨，每一枚都有名字。"
+ },
+ {
+  "id": "sha_zao",
+  "name": "沙枣",
+  "gender": "f",
+  "faction": "shahai",
+  "region": "xi",
+  "title": "沙海商队女管事",
+  "desc": "跑沙海的商队管事，认得每一条沙脊。她说沙漠不会骗人，骗人的是沙子底下的东西。"
+ },
+ {
+  "id": "a_yang",
+  "name": "阿羊",
+  "gender": "f",
+  "faction": "tianlang",
+  "region": "xi",
+  "title": "天狼部牧女",
+  "desc": "天狼部放羊的姑娘，一个人管三百头羊。她说羊比人好，羊认路。"
+ },
+ {
+  "id": "jing_shui",
+  "name": "静水",
+  "gender": "f",
+  "faction": "xumi",
+  "region": "xi",
+  "title": "须弥寺比丘尼",
+  "desc": "须弥寺的比丘尼，说话很轻。她说寺里的人都想渡人，她只想渡自己，渡了三十年还没渡过去。"
+ },
+ {
+  "id": "xue_ni",
+  "name": "雪猊",
+  "gender": "f",
+  "faction": "xueyuan",
+  "region": "bei",
+  "title": "雪原部女先知",
+  "desc": "雪原部的先知，眼睛是灰的，看东西不用光。她说她看见了你的死期，但不会告诉你。"
+ },
+ {
+  "id": "bing_xiao",
+  "name": "冰绡",
+  "gender": "f",
+  "faction": "xuanbing",
+  "region": "bei",
+  "title": "玄冰宫剑侍",
+  "desc": "玄冰宫的剑侍，守着一道谁也过不去的冰阶。她说她守的不是路，是一个约。"
+ }
+]

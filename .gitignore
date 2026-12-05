@@ -1,0 +1,16 @@
+# OS / 编辑器噪点
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# 依赖与构建产物（本项目本身零依赖，这几个是给临时脚本留的口子）
+node_modules/
+build/_batches/
+*.log
+
+# 原始大图（压缩后的 webp 才是发布内容）
+*.psd
+*.ai
