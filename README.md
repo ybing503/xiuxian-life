@@ -1,5 +1,7 @@
 # 修真一世 · 修仙人生模拟器
 
+> **在线游玩：[ybing503.github.io/xiuxian-life](https://ybing503.github.io/xiuxian-life/)** ｜ 本地：双击 `index.html`
+
 双击 `index.html` 就能玩，零依赖、零构建、纯静态。参考了 [lifeRestart](https://github.com/VickScarlet/lifeRestart)（现仓库名 `VickScarlet/remake`，MIT）的玩法骨架，以及 [jian-yu-dan](https://github.com/bt070512/jian-yu-dan) 的单文件静态结构思路。
 **两个参考项目的许可证并不相同**：前者 MIT、后者无许可证，具体边界见 [NOTICE.md](NOTICE.md)。
 
