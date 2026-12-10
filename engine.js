@@ -505,7 +505,7 @@
     if (foe && w.stage === 'enemy' && !s.rel[foe]) {
       s.rel[foe] = { aff: -40, stage: 'enemy' };
       const nm = (s.rel[foe === b ? a : b] || {});
-      text = (text ? text + ' ' : '') + `${D.NPCS[foe].name}连带着把你记恨上了——在你道侣的仇人眼里，你也是仇人。`;
+      text = (text ? text + ' ' : '') + `${D.NPCS[foe].name}连带着把你记恨上了。仇家的人看你也一样，是仇人。`;
     }
     if (!text) return null;
     // 江湖传闻是江湖的事，不占你这一年；只有直接冲着你来的，才写进你的日记
@@ -724,7 +724,7 @@
     if (s.age >= lifespan(s)) {
       s.alive = false;
       s.death = { reason: 'old', span: lifespan(s) };
-      out.push(pushLog(s, { kind: 'death', text: '灯芯熬到了尽头。你走的时候很安静，像一片叶子落回土里。', chips: [] }));
+      out.push(pushLog(s, { kind: 'death', text: '灯芯熬到了尽头。你走得很安静，屋里没人知道。', chips: [] }));
       return out;
     }
     return out;
