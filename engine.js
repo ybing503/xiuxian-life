@@ -256,7 +256,7 @@
   const FILLERS = [
     '这一年没什么大事。你照旧打坐、吃饭、看云。',
     '一年过去。修行不快不慢，人也没瘦没胖。',
-    '山里的雪下了又化。你数着自己的呼吸过了四季。',
+    '山里的雪下了又化。你打坐修行，一年就这么过去。',
     '这一年你把同一段功法念了三千遍，念到麻木。',
     '无事。你在窗下坐了一年，什么也没想。',
     '这一年你睡得很多，梦里比醒着热闹。'
@@ -382,7 +382,7 @@
       `听说${a}与${b}在一场法会上照过面，算是认识了。`,
       `听说${a}与${b}同席喝过一回酒，散场时互相留了名字。`,
       `听说${a}替${b}垫过一笔灵石，两人就此有了来往。`,
-      `听说${a}在渡口撞见${b}，两人为了同一条船争了半天，最后同船走的。`
+      `听说${a}在渡口撞见${b}，两人为了同一条船争了一场，最后同船走的。`
     ]),
     friend: (a, b) => pick([
       `听说${a}与${b}成了至交。两人同进同出，谁也不服谁，可谁也离不开谁。`,
@@ -395,9 +395,9 @@
       `听说${b}夺了${a}的东西，${a}追了三个洲，追到也没要回来。`
     ]),
     lover: (a, b) => pick([
-      `听说${a}与${b}走得很近。坊间说法很多，没人敢当真。`,
+      `听说${a}与${b}走得很近。坊间说法很多，都没有实据。`,
       `听说${a}每逢十五都去${b}那边，一次没落下。`,
-      `听说${b}替${a}挡过一击，之后两人的关系就说不清了。`
+      `听说${b}替${a}挡过一击，之后两人的关系就暧昧了起来。`
     ]),
     spouse: (a, b) => pick([
       `听说${a}与${b}结成了道侣，办了三日流水席，五洲都有人去。`,
@@ -416,7 +416,7 @@
   /* 只是江湖上的一件小事，不动关系 */
   const FLAVOR = [
     (a, b) => `听说${a}与${b}在拍卖会上抢同一件东西，价钱抬到没人敢接。`,
-    (a, b) => `听说${a}去了${b}的地界，被人挡在山门外，站了半宿就走了。`,
+    (a, b) => `听说${a}去了${b}的地界，被人挡在山门外，站了一阵就走了。`,
     (a, b) => `听说${a}替${b}说过一句话，那话传出去，损了${a}自己不少名声。`,
     (a, b) => `听说${a}与${b}在一处荒山里撞见同一头妖兽，最后谁也没动手，各自退了。`,
     (a, b) => `听说${b}病了一场，${a}送过药，没留名字。`,
@@ -505,7 +505,7 @@
     if (foe && w.stage === 'enemy' && !s.rel[foe]) {
       s.rel[foe] = { aff: -40, stage: 'enemy' };
       const nm = (s.rel[foe === b ? a : b] || {});
-      text = (text ? text + ' ' : '') + `${D.NPCS[foe].name}连带着把你记恨上了。仇家的人看你也一样，是仇人。`;
+      text = (text ? text + ' ' : '') + `${D.NPCS[foe].name}连带着把你记恨上了，仇家看你也一样是仇人。`;
     }
     if (!text) return null;
     // 江湖传闻是江湖的事，不占你这一年；只有直接冲着你来的，才写进你的日记
@@ -534,7 +534,7 @@
           r.stage = 'lover';
           out.push(pushLog(s, {
             kind: 'event',
-            text: `你和${nm}之间那层纸，某天不知怎么就薄了。谁也没说破，只是之后见面，都不太敢看对方。`,
+            text: `你和${nm}的感情到了只差说破的地步。谁也没先开口，只是之后见面，都不太敢看对方。`,
             chips: [{ label: nm, value: D.REL_STAGE.lover, text: true }]
           }));
           continue;
@@ -565,7 +565,7 @@
           r.stage = 'friend';
           out.push(pushLog(s, {
             kind: 'event',
-            text: `你和${nm}来往久了，不知不觉就成了能托付性命的朋友。`,
+            text: `你和${nm}来往久了，成了能托付性命的朋友。`,
             chips: [{ label: nm, value: D.REL_STAGE.friend, text: true }]
           }));
         }
@@ -629,7 +629,7 @@
         s.spr = clamp(s.spr + 3, 0, 100);
         out.push(pushLog(s, {
           kind: 'break',
-          text: `修为到了。你闭关九日，破开「${next.name}」瓶颈，一身经脉如洗。`,
+          text: `修为到了。你闭关九日，破开「${next.name}」瓶颈，全身经脉通畅。`,
           chips: [{ label: '境界', value: next.name, text: true }].concat(pill ? [{ label: '资源', value: -40 }] : [])
         }));
         if (next.name === '飞升') {
@@ -646,7 +646,7 @@
         if (s.realm === 9) {
           s.alive = false;
           s.death = { reason: 'trib', span: lifespan(s) };
-          out.push(pushLog(s, { kind: 'death', text: '第九道劫雷落下。你的道行、你的名字，都留在了那片焦土里。', chips: [] }));
+          out.push(pushLog(s, { kind: 'death', text: '第九道劫雷落下，你的道行和名字都留在了那片焦土里。', chips: [] }));
           return out;
         }
         out.push(pushLog(s, {
@@ -658,7 +658,7 @@
     } else if (next && s.exp >= next.need * 0.55 && rnd() < 0.12) {
       out.push(pushLog(s, {
         kind: 'minor',
-        text: `你觉得「${next.name}」的门就在不远处了，看不见，但摸得到。`,
+        text: `你觉得离突破「${next.name}」不远了。`,
         chips: []
       }));
     }
@@ -712,7 +712,7 @@
     if (s.spr <= 0) {
       s.alive = false;
       s.death = { reason: 'heimu', span: lifespan(s) };
-      out.push(pushLog(s, { kind: 'death', text: '道心碎尽。你在洞府里笑了很久，笑到没有声音。', chips: [] }));
+      out.push(pushLog(s, { kind: 'death', text: '道心碎尽，你在洞府里笑到没了声音。', chips: [] }));
       return out;
     }
     if (s.lif <= 0) {
@@ -724,7 +724,7 @@
     if (s.age >= lifespan(s)) {
       s.alive = false;
       s.death = { reason: 'old', span: lifespan(s) };
-      out.push(pushLog(s, { kind: 'death', text: '灯芯熬到了尽头。你走得很安静，屋里没人知道。', chips: [] }));
+      out.push(pushLog(s, { kind: 'death', text: '寿元到了尽头，你走得很安静，屋里没人知道。', chips: [] }));
       return out;
     }
     return out;
